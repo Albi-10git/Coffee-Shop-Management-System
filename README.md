@@ -1,4 +1,4 @@
- Coffee Shop Management System
+## Coffee Shop Management System
 
 Streamlit CRUD application using Python DB-API with the same `coffee_orders` table from Lab 9.
 
